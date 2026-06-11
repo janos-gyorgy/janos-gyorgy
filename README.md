@@ -14,6 +14,12 @@ I like building things that make other things easier to understand: a self-updat
 
 **[gitops-argocd-umbrella-charts](https://github.com/janos-gyorgy/gitops-argocd-umbrella-charts)** — Helm charts that generate Applications, AppProjects, NetworkPolicies, and RBAC from a single `applications.yml`. The app-of-apps layer that drives the homelab.
 
+**[homelab-split-ingress](https://github.com/janos-gyorgy/homelab-split-ingress)** — Zero open ports and valid local HTTPS at the same time: Cloudflare Tunnel for the outside, Pi-hole split DNS and a DNS-01 wildcard cert for the inside, one Traefik serving both.
+
+**[brew-buddy](https://github.com/janos-gyorgy/brew-buddy)** — The brewing tracker. Recipes, batch lifecycle, pH/Brix fermentation logs, F2 variants. React + Hono + Drizzle + PostgreSQL, deployed with a Helm chart like everything else here.
+
+**[dice-n-shrines-devlog](https://github.com/janos-gyorgy/dice-n-shrines-devlog)** — Design, math, and balance tuning for a browser strategy game ([playable](https://dice.hippotion.com)). Telemetry data found a balance problem playtesting never showed.
+
 ---
 
 ### Stack
